@@ -74,3 +74,10 @@ Three lines: what was wrong, what you changed with its numbers, what you measure
 4. Add controls that forgive, a clear answer to every action and a quick restart (one-more-go 03, 01, 08).
 5. Give it a readable picture: one strong light, one accent colour for what matters, fog for depth. Then one sound for each important event.
 6. Give it to a person. Only then add content.
+
+**Make one scene look right before you build the second one.** Rules that pass every test do not make a game look good, and code made of boxes stays boxes.
+
+- Pick one place the player sees most, from the player's own camera.
+- Before you write its look, open the name-the-look files for the main light, bounced light, colour temperature, surfaces and repeating textures. Read them, do not work from memory.
+- Say early what you cannot make well from code: people, props and real surfaces need models and textures. Ask the user where they should come from.
+- Look at a screenshot after each change, not after the whole game. Show the user this one scene and wait for their opinion before you make more places.

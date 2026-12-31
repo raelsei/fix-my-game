@@ -200,3 +200,40 @@ Files are in `https://raw.githubusercontent.com/raelsei/name-the-look/main/src/c
 - Guide page → Moods → guide/4-moods.md
 - Guide page → Textures without photos → guide/5-textures-without-photos.md
 - Guide page → About this guide → guide/6-about.md
+
+## loud-and-clear: Sound, interface, text and accessibility
+
+Files are in `https://raw.githubusercontent.com/raelsei/loud-and-clear/main/src/content/`
+
+- Hits sound thin, like a click in a menu. → Layers → topics/01-layers.md
+- The same sound again and again gets on my nerves. → Variation → topics/02-variation.md
+- I cannot hear what people say over the music. → Ducking → topics/03-ducking.md
+- I get hit and never knew it was coming. → The sound before the attack → topics/04-warning-sound.md
+- I turn the volume up for the voices and down again for the explosions. → Mixing → topics/05-mixing.md
+- The big moment does not feel big. → Silence → topics/06-silence.md
+- The same tune plays while I walk and while I fight for my life. → Music that follows → topics/07-music-that-follows.md
+- The world sounds dead, or I can hear the loop. → Ambience → topics/08-ambience.md
+- My character floats over the ground. → Footsteps → topics/09-footsteps.md
+- Every button beeps at me the same way. → Interface sounds → topics/10-interface-sounds.md
+- There is so much on the screen that I miss the game. → What belongs on screen → topics/11-what-belongs-on-screen.md
+- I died and did not know I was that weak. → Health at a glance → topics/12-health-at-a-glance.md
+- Numbers fly everywhere and none of them tell me anything. → Damage numbers → topics/13-damage-numbers.md
+- It says press A and I have no A. → Button prompts → topics/14-button-prompts.md
+- With a controller I never know where I am in the menu. → Menus with a gamepad → topics/15-menus-with-a-gamepad.md
+- I have to stand up and walk to the TV to read this. → Text size → topics/16-text-size.md
+- The camera hole sits on my health bar. → Safe areas → topics/17-safe-areas.md
+- On my wide screen the map sits in the middle of nowhere. → From phone to TV → topics/18-phone-to-tv.md
+- The screen is just blank. Is it broken? → Empty and error states → topics/19-empty-and-error-states.md
+- I press the button as fast as I can until they stop talking. → Dialogue nobody skips → topics/20-dialogue.md
+- It does not matter what I pick, they say the same thing. → Choices that change something → topics/21-choices.md
+- That guard has told me about his knee forty times. → Short lines during play → topics/22-short-lines-in-play.md
+- I came back after a week and have no idea what to do. → Quest text → topics/23-quest-text.md
+- I read the whole text and still do not know if it is better. → Item descriptions → topics/24-item-descriptions.md
+- In German the button text runs out of the button. → Text that can be translated → topics/25-text-that-can-be-translated.md
+- With the sound off, I do not know what is going on. → Captions → topics/26-captions.md
+- I shot my own team. They all look the same to me. → Colour blindness → topics/27-colour-blindness.md
+- After ten minutes I feel sick. → Less shake, less flashing → topics/28-shake-and-flashing.md
+- I cannot reach that key and I cannot change it. → Remapping → topics/29-remapping.md
+- My hand hurts from holding the sprint button. → Hold or toggle → topics/30-hold-or-toggle.md
+- I hold my child in one arm. I can never press both at once. → One-handed play → topics/31-one-handed-play.md
+- I love the story but I cannot get past this fight. → Difficulty help → topics/32-difficulty-help.md

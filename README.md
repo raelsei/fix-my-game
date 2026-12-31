@@ -9,7 +9,7 @@ It uses four open guides:
 | [One more go](https://koray.dev/one-more-go/) | Why people keep playing: goals, rewards, difficulty, prices |
 | [Walk this way](https://koray.dev/walk-this-way/) | Maps, levels, enemies and characters |
 | [Name the look](https://koray.dev/name-the-look/) | Light, materials, effects, animation, camera and speed |
-| Loud and clear (almost finished) | Sound, interface, text and accessibility |
+| [Loud and clear](https://koray.dev/loud-and-clear/) | Sound, interface, text and accessibility |
 
 ## Install
 
