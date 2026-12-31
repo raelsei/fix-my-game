@@ -1,0 +1,202 @@
+# What the player says, and the file that helps
+
+Made by `build.mjs`. Do not edit. Each line: complaint (other words) → name → file.
+
+## one-more-go: Why people keep playing: goals, rewards, difficulty, prices
+
+Files are in `https://raw.githubusercontent.com/raelsei/one-more-go/main/src/content/`
+
+- Hits and pickups feel like nothing happened. (flat, weak, juice, impact, dull, boring combat) → Feedback that means something → mechanics/01-feedback-that-means-something.md
+- People close the game in the first minute. (tutorial, onboarding, start, first minute, quit, leave) → Curiosity before instructions → mechanics/02-curiosity-before-instructions.md
+- Players say "but I pressed it!" (controls, jump, input, unfair, clumsy, frustrating) → Controls that forgive → mechanics/03-controls-that-forgive.md
+- Rounds feel decided long before they end. (predictable, tension, boring, rounds, comeback) → Uncertain success → mechanics/04-uncertain-success.md
+- Rewards are always the same, so nobody looks forward to them. (loot, chests, drops, boring rewards, random) → Surprise rewards → mechanics/05-surprise-rewards.md
+- Someone opened forty chests and still has nothing. (loot, luck, unfair, gacha, pity, drop rate, angry) → Bad luck insurance → mechanics/06-bad-luck-insurance.md
+- Players lose and have no idea how close they were. (death, game over, quit, unfair, progress, pointless) → So close → mechanics/07-so-close.md
+- People quit on the game over screen. (restart, respawn, loading, death, slow, quit) → Instant retry → mechanics/08-instant-retry.md
+- New players call it too hard and leave. (too hard, too easy, difficulty, balance, quit) → Closer to easy → mechanics/09-closer-to-easy.md
+- Players lose three times in a row and are gone. (difficulty, losing streak, stuck, frustrating, rage quit) → Break the losing run → mechanics/10-break-the-losing-run.md
+- People stop as soon as they finish one thing. (goals, quests, aimless, stop, nothing to do) → Overlapping goals → mechanics/11-overlapping-goals.md
+- Nobody starts the long goals. (progress, upgrades, grind, slow start, tutorial) → A head start → mechanics/12-a-head-start.md
+- The big goal is so far away that nobody moves towards it. (grind, collection, too long, far, slow) → Small bites, complete sets → mechanics/13-small-bites-complete-sets.md
+- Players leave and have no reason to come back. (return, come back, retention, idle, timer) → Unfinished business → mechanics/14-unfinished-business.md
+- Doing the same thing gets dull after twenty minutes. (repetitive, boring, loop, pace, day and night) → A day in two halves → mechanics/15-a-day-in-two-halves.md
+- Every run feels the same. (builds, upgrades, same, repetitive, replay, boring) → My own build → mechanics/16-my-own-build.md
+- Players who miss one day never return. (daily, return, retention, habit, streak) → A streak that forgives → mechanics/17-a-streak-that-forgives.md
+- People open the game and do not know what to do. (daily, quests, aimless, nothing to do, return) → Today's job → mechanics/18-todays-job.md
+- Old players are bored and new ones can never catch up. (season, update, veterans, late game, restart, bored) → A clean slate → mechanics/19-a-clean-slate.md
+- Nobody opens our notifications. (notifications, email, return, messages) → A message about their world → mechanics/20-a-message-about-their-world.md
+- It has every trick, and people still do not care. (motivation, meaning, empty, shallow, boring, soul) → Skill, freedom, connection → mechanics/21-skill-freedom-connection.md
+- Players do not feel that anything in the game is theirs. (customise, decorate, housing, building, own) → Made by hand → mechanics/22-made-by-hand.md
+- There is no tension. Players never risk anything. (risk, stakes, bet, safe, tension, boring) → Bet what you earned → mechanics/23-bet-what-you-earned.md
+- People finish the content and leave for good. (multiplayer, friends, community, endgame, content) → Come back for people → mechanics/24-come-back-for-people.md
+- I do not know where to begin. → Start here → sections/1-start-here.md
+- I know the kind of game I want, but not what keeps people in it. → Recipes → sections/2-recipes.md
+- Players are either broke or have more money than they can spend. → Prices and money → sections/3-prices-and-money.md
+- I cannot tell whether a change helped. → Measure it → sections/4-measure-it.md
+- I read a trick somewhere and want to know if it is true. → Myths → sections/5-myths.md
+- Guide page → How this guide was made → sections/6-how-this-guide-was-made.md
+
+## walk-this-way: Maps, levels, enemies and characters
+
+Files are in `https://raw.githubusercontent.com/raelsei/walk-this-way/main/src/content/`
+
+- Some jumps are impossible and some rooms feel wrong, and nobody knows why. → Measure first → topics/01-measure-first.md
+- Players get lost and open the map every ten seconds. → Landmarks → topics/02-landmarks.md
+- Every part of the map looks the same. → Regions and edges → topics/03-regions-and-edges.md
+- Players walk back through empty rooms they have already cleared. → Loops and shortcuts → topics/04-loops-and-shortcuts.md
+- Players miss the door that is right in front of them. → Light the way → topics/05-light-the-way.md
+- The view is pretty, but nobody looks at the goal. → Lines that point → topics/06-lines-that-point.md
+- The world is big, but nothing makes you curious. → Hide and reveal → topics/07-hide-and-reveal.md
+- Players skip the tutorial and then do not know what to do. → Teach without words → topics/08-teach-without-words.md
+- The world looks nice but nothing seems to have happened there. → Places that tell → topics/09-places-that-tell.md
+- The game is exciting for five minutes, then tiring. → Peaks and rests → topics/10-peaks-and-rests.md
+- Players quit at level 6 and you do not know why. → The difficulty curve → topics/11-the-difficulty-curve.md
+- Failing means playing the same easy part again. → Checkpoints → topics/12-checkpoints.md
+- The scary place is not scary and the safe place is not cosy. → Safe and dangerous → topics/13-safe-and-dangerous.md
+- The level feels like a corridor. → Linear levels → topics/14-linear-levels.md
+- The world feels like a menu of levels. → Hubs → topics/15-hubs.md
+- The map is huge and empty. → Open worlds → topics/16-open-worlds.md
+- Every random level is different and they all feel the same. → Made by rules → topics/17-made-by-rules.md
+- Players get stuck, or skip half of the level. → Locks and keys → topics/18-locks-and-keys.md
+- The hero looks mean and the villain looks sweet. → Round, square, sharp → topics/19-round-square-sharp.md
+- All the people in the game look like the same person in different clothes. → Proportions → topics/20-proportions.md
+- In a busy fight, players cannot tell who is who. → Read at a glance → topics/21-read-at-a-glance.md
+- The characters stand there like mannequins. → The line of a pose → topics/22-the-line-of-a-pose.md
+- Every character moves like the player. → A walk of their own → topics/23-a-walk-of-their-own.md
+- Each character is good alone, but together they are boring. → A cast, not a crowd → topics/24-a-cast-not-a-crowd.md
+- Every fight feels the same, even with ten kinds of enemy. → Enemy roles → topics/25-enemy-roles.md
+- Enemies either ignore me or know exactly where I am. → Enemies that notice → topics/26-enemies-that-notice.md
+- Players fight the whole room from the doorway. → Arenas and cover → topics/27-arenas-and-cover.md
+- The boss is just a normal enemy with a huge health bar. → Boss fights → topics/28-boss-fights.md
+- Players say the enemy cheats. → Fair warning → topics/29-fair-warning.md
+- Guide page → Where to start → guide/1-where-to-start.md
+- Guide page → Watch someone play → guide/2-watch-someone-play.md
+- Guide page → About this guide → guide/3-about.md
+
+## name-the-look: Light, materials, effects, animation, camera and speed
+
+Files are in `https://raw.githubusercontent.com/raelsei/name-the-look/main/src/content/`
+
+- Edges look razor sharp and computer-made. → Bevel → terms/01-bevel.md
+- Round things show flat facets. → Smooth shading → terms/02-smooth-shading.md
+- Ground and cliffs are flat, even at the outline. → Displacement → terms/03-displacement.md
+- The world is empty, or objects sit in rows. → Scatter → terms/04-scatter.md
+- Roads, pipes and flight paths are straight or jerky. → Spline → terms/05-spline.md
+- Characters are hard to tell apart. → Silhouette → terms/06-silhouette.md
+- The game slows down when a lot is in view. → Level of detail → terms/07-level-of-detail.md
+- Everything looks like the same plastic. → PBR material → terms/08-pbr.md
+- A surface is evenly shiny, like it was just made. → Roughness map → terms/09-roughness-map.md
+- Gold looks like yellow paint. → Metalness → terms/10-metalness.md
+- Bricks look like printed wallpaper. → Normal map → terms/11-normal-map.md
+- Cobblestones look painted on when you walk over them. → Parallax mapping → terms/12-parallax.md
+- Surfaces are one flat colour. → Procedural noise → terms/13-procedural-noise.md
+- Textures stretch on cliffs. → Triplanar mapping → terms/14-triplanar.md
+- One prop is blurry next to a crisp one. → Texel density → terms/15-texel-density.md
+- Every wall is a clean copy of the next one. → Decals → terms/16-decals.md
+- Props look brand new. → Edge wear → terms/17-edge-wear.md
+- Car paint looks like plain plastic. → Clearcoat → terms/18-clearcoat.md
+- Skin and leaves look like painted wood. → Subsurface scattering → terms/19-subsurface-scattering.md
+- Glass is just see-through grey. → Refraction → terms/20-glass-refraction.md
+- Lamps and screens look switched off. → Emission → terms/21-emission.md
+- A character looks flat, or gets lost in the background. → Key, fill and rim light → terms/22-three-point-light.md
+- Shadows are jagged, or missing. → Soft shadows → terms/23-soft-shadows.md
+- Objects seem to float or look pasted on. → Ambient occlusion → terms/24-ambient-occlusion.md
+- Metal is black and shadows are dead grey. → Environment lighting → terms/25-environment-light.md
+- Rooms are dark except where the sun hits. → Global illumination → terms/26-global-illumination.md
+- Many lights make the game slow. → Baked lighting → terms/27-baked-light.md
+- Wet floors and mirrors look matte. → Reflections → terms/28-reflections.md
+- Water and force fields look the same from every angle. → Fresnel effect → terms/29-fresnel.md
+- Light on the ground is one even patch. → Light cookie → terms/30-light-cookie.md
+- The scene has light but no mood. → Colour temperature → terms/31-colour-temperature.md
+- The sky is a flat blue. → Atmospheric scattering → terms/32-sky-scattering.md
+- Mountains look small and near. → Aerial perspective → terms/33-aerial-perspective.md
+- Valleys and swamps have no atmosphere. → Height fog → terms/34-height-fog.md
+- Light has no body. → Volumetric fog and light shafts → terms/35-volumetric-fog.md
+- Clouds are a picture stuck to the sky. → Volumetric clouds → terms/36-clouds.md
+- The sea is a blue floor. → Water waves → terms/37-water-waves.md
+- Water meets the shore in a hard line. → Water depth and foam → terms/38-water-depth.md
+- Underwater scenes look like blue air. → Caustics → terms/39-caustics.md
+- It rains but the street stays dry. → Wetness → terms/40-wetness.md
+- Engines, fires and footsteps leave no trace. → Particles → terms/41-particles.md
+- Smoke cuts through the floor in a hard line. → Soft particles → terms/42-soft-particles.md
+- Fast swings and shots are hard to follow. → Trails → terms/43-trails.md
+- Plants stand like plastic. → Wind sway → terms/44-wind.md
+- Jumps and hits feel stiff. → Squash and stretch → terms/45-squash-and-stretch.md
+- High speed does not feel fast. → Motion blur → terms/46-motion-blur.md
+- Explosions have no weight. → Screen shake → terms/47-screen-shake.md
+- The eye does not know where to look. → Depth of field → terms/48-depth-of-field.md
+- Rooms feel cramped, or speed feels slow. → Field of view → terms/49-field-of-view.md
+- The view is busy and nothing stands out. → Composition → terms/50-composition.md
+- Bright things do not feel bright. → Bloom → terms/51-bloom.md
+- The sun and lamps burn out to flat white. → Tone mapping → terms/52-tone-mapping.md
+- The picture is correct but has no feeling. → Colour grading → terms/53-colour-grading.md
+- Caves are black and outdoors is blinding. → Exposure → terms/54-exposure.md
+- The picture is too clean for a horror or retro mood. → Vignette, grain and fringing → terms/55-film-effects.md
+- You want a cartoon, but the light looks real. → Toon shading → terms/56-toon-shading.md
+- Cartoon objects blend into each other. → Outlines → terms/57-outlines.md
+- You want a retro look from 3D models. → Pixelated 3D → terms/58-pixel-art-3d.md
+- Gradients show steps, or you want a one-colour retro look. → Dithering → terms/59-dithering.md
+- Colours are random and noisy. → Limited palette → terms/60-colour-palette.md
+- You are a small team and realism takes too long. → Low poly → terms/61-low-poly.md
+- Edges look like stairs and thin lines flicker. → Anti-aliasing → terms/62-anti-aliasing.md
+- Distant floors shimmer or turn to mush. → Mipmaps and filtering → terms/63-mipmaps.md
+- You can see the same patch of grass repeat. → Hiding texture tiling → terms/64-texture-tiling.md
+- Lit surfaces have dark stripes, or shadows float away from feet. → Shadow bias → terms/65-shadow-acne.md
+- Two surfaces flicker through each other. → Z-fighting → terms/66-z-fighting.md
+- The night sky has visible rings. → Banding → terms/67-banding.md
+- A thousand trees bring the game to a halt. → Instancing → terms/68-instancing.md
+- The game is slow and nobody knows why. → Frame budget → terms/69-frame-budget.md
+- Rooms behind walls still cost time. → Occlusion culling → terms/70-occlusion-culling.md
+- Tiny things far away still cost time. → View distance → terms/71-view-distance.md
+- Smoke, leaves or grass close to the camera make the game stutter. → Overdraw → terms/72-overdraw.md
+- A room full of small props is slower than one huge model. → Draw calls → terms/73-draw-calls.md
+- It is slow only at high resolution. → Render scale and upscaling → terms/74-render-scale.md
+- Turning shadows off doubles the speed. → Shadow budget → terms/75-shadow-budget.md
+- Every lamp I add makes it slower. → Fewer, smaller lights → terms/76-light-limit.md
+- The game loads slowly, or stutters when you turn around. → Texture memory → terms/77-texture-memory.md
+- A distant forest costs as much as a near one. → Impostors → terms/78-impostors.md
+- The first explosion freezes the game for a moment. → Shader warm-up → terms/79-shader-stutter.md
+- Small hiccups whenever many bullets fly. → Object pooling → terms/80-pooling.md
+- It says 60 frames per second but still looks jerky. → Smooth movement → terms/81-frame-pacing.md
+- The world is too big to load at once. → Level streaming → terms/82-level-streaming.md
+- A crowd slows the game even when it is far away. → Update less often → terms/83-update-less.md
+- Mountains look like crumpled paper. → Hydraulic erosion → terms/84-erosion.md
+- The meadow is a green carpet. → Grass → terms/85-grass.md
+- Trees stand on clean, empty ground. → Ground cover → terms/86-ground-cover.md
+- Every tree and house is the same one. → Variation → terms/87-variation.md
+- Large buildings are blurry, or need too many textures. → Trim sheets → terms/88-trim-sheet.md
+- It snows, but nothing turns white. → Snow and moss cover → terms/89-snow-cover.md
+- Characters walk through snow without leaving a mark. → Tracks and footprints → terms/90-tracks.md
+- Small things hover above the table. → Contact shadows → terms/91-contact-shadows.md
+- It is always noon. → Day and night cycle → terms/92-day-night.md
+- Rain is just white lines on the screen. → Rain → terms/93-rain.md
+- Fire looks like an orange sticker. → Fire → terms/94-fire.md
+- Hot air and magic have no force. → Heat haze and distortion → terms/95-heat-haze.md
+- The world is pretty but dead. → Ambient life → terms/96-ambient-life.md
+- Feet hang in the air on stairs. → Foot placement → terms/97-foot-ik.md
+- Capes and hair are stiff like wood. → Cloth and secondary motion → terms/98-cloth.md
+- The camera feels nailed to the player. → Camera follow → terms/99-camera-follow.md
+- Faces look dead, like dolls. → Living eyes → terms/100-eyes.md
+- Hair looks like a plastic helmet. → Hair and fur → terms/101-hair.md
+- Characters talk and fight with a frozen face. → Facial expressions → terms/102-facial-expressions.md
+- Characters snap from one move to the next. → Animation blending → terms/103-animation-blending.md
+- Beaten enemies fall like planks. → Ragdoll → terms/104-ragdoll.md
+- Hits have no weight. → Hit stop → terms/105-hit-stop.md
+- Explosions leave the wall untouched. → Destruction → terms/106-destruction.md
+- Things vanish in one frame, or fade like a ghost. → Dissolve → terms/107-dissolve.md
+- Grass, path and rock meet in hard lines. → Terrain blending → terms/108-terrain-blending.md
+- Brushed steel looks like grey plastic. → Anisotropic highlights → terms/109-anisotropy.md
+- Beetles, bubbles and shells have one flat colour. → Iridescence → terms/110-iridescence.md
+- City windows are flat, with nobody home. → Interior mapping → terms/111-interior-mapping.md
+- Reflections, shadows and bounced light do not agree. → Ray tracing → terms/112-ray-tracing.md
+- The hero disappears behind walls, roofs and trees. → See-through walls → terms/113-see-through-walls.md
+- In a fight I cannot see the enemy and the hero together. → Lock-on camera → terms/114-lock-on-camera.md
+- The whole picture trembles with every small step or jump. → Dead zone → terms/115-camera-dead-zone.md
+- The camera jumps to a new place and I lose my direction. → Camera blend → terms/116-camera-blend.md
+- Guide page → How to ask → guide/1-how-to-ask.md
+- Guide page → What comes first → guide/2-what-comes-first.md
+- Guide page → When it is slow → guide/3-when-it-is-slow.md
+- Guide page → Moods → guide/4-moods.md
+- Guide page → Textures without photos → guide/5-textures-without-photos.md
+- Guide page → About this guide → guide/6-about.md
